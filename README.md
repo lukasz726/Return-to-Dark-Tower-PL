@@ -6,6 +6,7 @@
 
 Chciałem zagrać w Return to Dark Tower po polsku. Kiedy z Wieży wyłania się przeciwnik, wolę przeczytać jego słowa na głos i zobaczyć reakcję graczy niż przerywać
 opowieść, żeby ją przetłumaczyć. 
+
 Tak powstało fanowskie spolszczenie. Przygotowałem je dla siebie i dla osób, którym trudniej grać po angielsku. Chciałem, żeby każdy przy stole mógł sam odczytać wskazówkę, wyłapać żart i dać się wciągnąć w historię Czterech Królestw..
 
 Aby wiernie oddać świat gry, korzystałem również z podręcznika Return to Dark Tower Fantasy Roleplaying.
