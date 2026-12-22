@@ -21,6 +21,7 @@ Aby wiernie oddać świat gry, korzystałem również z podręcznika Return to D
 - Dostosowałem polskie napisy do przycisków i okien. Przygotowałem też polskie logo i wybrane grafiki.
 - Uporządkowałem statystyki i poprawiłem sposób wyświetlania czasu tury.
 - W polskiej wersji poprawiłem działanie dwóch zadań. W jednym z nich po wczytaniu gry ten sam efekt mógł wystąpić kilka razy. Obie zmiany według mnie są z powodu błędu w kodzie aplikacji. Nie potwierdzałem tego z wydawcą, ale do takich wniosków doszedłem po testach fizycznych w tych miejscach w aplikacji.
+- ... Więcej informacji, aby nie zanudzać:) możesz przeczytać w pliku **Kulisy powstawania polskiej wersji aplikacji**.
 
 ## Pokaz tłumaczenia
 
