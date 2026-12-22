@@ -100,7 +100,9 @@ Spolszczenie przygotowałem wyłącznie na Androida.
 <details>
 <summary>Co zrobić w razie ostrzeżenia Google Play Protect?</summary>
 
-Jeśli system zgłasza zagrożenie lub blokuje instalację, przerwij ją i pozostaw ochronę włączoną. Film z instalacji pokazuje przebieg pojedynczej próby. To, że udało mi się uruchomić grę, nie potwierdza bezpieczeństwa instalatora. [Więcej o Google Play Protect](https://support.google.com/googleplay/answer/2812853?hl=pl).
+W trakcie kilkukrotnych prób testując różne wersje wykonanej aplikacji na telefonie Samsungu S24 Ultra i Pixel 11 Pro XL otrzymywałem za każdym razem z Play Protect ostrzeżenie przed instalacją. Przypuszczam, że może to mieć związek z przygotowywaniem przez aplikację zmodyfikowanych kopii plików gry i przekazaniem ich Androidowi do instalacji oraz z tym że nie jest to oficjalna aplikacja ze sklepu Play tylko autorska.
+Jeśli otrzymasz propozycję skanowania to jest to osobny komunikat. Podczas skanowania gotowej aplikacji "PL" przez Google nie zostało wykryte żadne zagrożenie.
+Ochronę pozostaw zawsze włączoną. Film z instalacji pokazuje przebieg mojej instalacji z ostatniej na ten moment wersji aplikacji. Nie wykluczam że wydam jej nowszą wersję jeśli będzie to wymagało jakiś poprawek dla innych modeli telefonów z androidem. [Więcej o Google Play Protect](https://support.google.com/googleplay/answer/2812853?hl=pl).
 
 </details>
 
