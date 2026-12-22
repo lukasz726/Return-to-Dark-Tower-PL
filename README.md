@@ -1,6 +1,6 @@
 ![Powrót do Mrocznej Wieży – polskie menu główne](assets/01-menu.jpg)
 
-# Return to Dark Tower PL
+# Return to Dark Tower PL
 
 **Fanowskie spolszczenie aplikacji na Androida** · Wersja gry 1.3.9 (284) · Instalator 1.2 r2
 
@@ -40,7 +40,7 @@ Na filmie pokazuję, jak polskie tłumaczenie prezentuje się na poszczególnych
 Kliknij zrzut, żeby zobaczyć szczegóły.
 
 | Wybór dodatków | Zadanie miesięczne |
-| --- | --- |
+| :---: | :---: |
 | ![Wybór trybu gry i dodatków](assets/03-dodatki.jpg) | ![Ziarna Dzikości – polecenie](assets/04-zadanie.jpg) |
 | **Sterowanie Wieżą** | **Statystyki** |
 | ![Panel świateł i dźwięków](assets/05-wieza.jpg) | ![Podsumowanie partii](assets/06-statystyki.jpg) |
@@ -62,13 +62,13 @@ Oryginalna aplikacja pozostaje na telefonie bez zmian. Obie wersje mają niezale
 
 ## Materiały do pobrania
 
-> ⚠️ **Ważna informacja przed instalacją**
->
-> Podczas testów na telefonach Samsung Galaxy S24 Ultra oraz Google Pixel 11 Pro XL usługa Google Play Protect wyświetlała ostrzeżenia dotyczące instalatora spolszczenia.
->
-> **Jeśli system zgłosi zagrożenie lub zablokuje instalację, przerwij ją i pozostaw ochronę włączoną.**
->
-> Więcej informacji znajdziesz w sekcji [Najczęstsze pytania](#najczęstsze-pytania) oraz w instrukcji instalacji.
+### ⚠️ Ważna informacja przed instalacją
+
+Podczas testów na telefonach Samsung Galaxy S24 Ultra oraz Google Pixel 11 Pro XL usługa Google Play Protect wyświetlała ostrzeżenia dotyczące instalatora spolszczenia.
+
+**Jeśli system zgłosi zagrożenie lub zablokuje instalację, przerwij ją i pozostaw ochronę włączoną.**
+
+Więcej informacji znajdziesz w sekcji [Najczęstsze pytania](#najczęstsze-pytania) oraz w instrukcji instalacji.
 
 **[Otwórz folder ze spolszczeniem na MEGA](https://mega.nz/folder/A1YU0RQJ#bhRnvvpud_Gjg7CCO-Ce0Q)**
 
@@ -135,9 +135,11 @@ Spolszczenie przygotowałem wyłącznie na Androida.
 
 **Jeśli system zgłosi zagrożenie lub zablokuje instalację, przerwij ją i pozostaw ochronę włączoną.**
 
-Sama propozycja przeskanowania aplikacji nie oznacza wykrycia zagrożenia. Jeśli chcesz, możesz skorzystać z tej opcji.
+**RTDT • Instalator PL** jest moją autorską aplikacją przygotowaną specjalnie na potrzeby tego fanowskiego spolszczenia. Udostępniam ją bezpośrednio graczom, poza oficjalnym sklepem Google Play.
 
-Podczas testów różnych wersji **RTDT • Instalator PL** na Samsungu i Pixelu widziałem ostrzeżenia Google Play Protect. Przypuszczam, że mogą mieć związek ze sposobem działania instalatora. Przygotowuje on zmodyfikowane kopie plików oryginalnej gry i przekazuje je systemowi Android do instalacji jako osobną aplikację. Google nie potwierdził przyczyny ostrzeżeń.
+W przypadku aplikacji pochodzących z takich źródeł Google Play Protect może zaproponować dodatkowe skanowanie. Sama propozycja przeskanowania aplikacji nie oznacza wykrycia zagrożenia. Jeśli chcesz, możesz skorzystać z tej opcji.
+
+Podczas testów różnych wersji instalatora na Samsungu i Pixelu spotkałem się również z ostrzeżeniami i blokadą instalacji. Przypuszczam, że mogą mieć związek ze specyficznym sposobem działania instalatora. Przygotowuje on zmodyfikowane kopie plików oryginalnej gry i przekazuje je systemowi Android do instalacji jako osobną aplikację. Google nie potwierdził przyczyny tych ostrzeżeń.
 
 Wielokrotnie sprawdzałem działanie instalatora na telefonie i przeprowadzałem kontrole techniczne. Instalator działa lokalnie i nie wymaga dostępu do internetu.
 
