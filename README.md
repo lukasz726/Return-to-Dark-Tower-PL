@@ -4,7 +4,11 @@
 
 **Fanowskie spolszczenie aplikacji na Androida** · Wersja gry 1.3.9 (284) · Instalator 1.2 r2
 
-Chciałem, żeby po wrzuceniu czaszki do Wieży każdy przy stole mógł wziąć telefon i przeczytać na głos, co nas tym razem spotkało. Sam też chciałem dać się wciągnąć w opowieść bez przerw na tłumaczenie.
+Chciałem zagrać w Return to Dark Tower po polsku. Kiedy z Wieży wyłania się przeciwnik, wolę przeczytać jego słowa na głos i zobaczyć reakcję graczy niż przerywać
+opowieść, żeby ją przetłumaczyć.
+Tak powstało fanowskie spolszczenie. Przygotowałem je dla siebie i dla osób, którym trudniej grać po angielsku. Chciałem, żeby każdy przy stole mógł sam odczytać wskazówkę, wyłapać żart i dać się wciągnąć w historię Czterech Królestw..
+
+Aby wiernie oddać świat gry, korzystałem również z podręcznika Return to Dark Tower Fantasy Roleplaying.
 
 [▶ Zobacz pokaz tłumaczenia na YouTube](https://youtu.be/Plag5wq1PYA) · [Zrzuty ekranu](#zrzuty-ekranu) · [Najczęstsze pytania](#najczęstsze-pytania)
 
