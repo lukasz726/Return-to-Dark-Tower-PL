@@ -15,7 +15,7 @@ Chciałem, żeby po wrzuceniu czaszki do Wieży każdy przy stole mógł wziąć
 - Przetłumaczyłem 3647 wpisów w głównej tabeli językowej. Obejmują m.in. przygotowanie partii, wydarzenia, zadania, walkę i eksplorację lochów.
 - Dostosowałem polskie napisy do przycisków i okien. Przygotowałem też polskie logo i wybrane grafiki.
 - Uporządkowałem statystyki i poprawiłem sposób wyświetlania czasu tury.
-- W polskiej wersji poprawiłem działanie dwóch zadań. W jednym z nich po wczytaniu gry ten sam efekt mógł wystąpić kilka razy. Obie zmiany wynikają z mojej interpretacji zasad. Nie znalazłem oficjalnej erraty, która by je potwierdzała.
+- W polskiej wersji poprawiłem działanie dwóch zadań. W jednym z nich po wczytaniu gry ten sam efekt mógł wystąpić kilka razy. Obie zmiany według mnie są z powodu błędu w kodzie aplikacji. Nie potwierdzałem tego z wydawcą, ale do takich wniosków doszedłem po testach fizycznych w tych miejscach w aplikacji.
 
 ## Pokaz tłumaczenia
 
