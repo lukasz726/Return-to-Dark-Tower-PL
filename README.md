@@ -4,24 +4,26 @@
 
 **Fanowskie spolszczenie aplikacji na Androida** · Wersja gry 1.3.9 (284) · Instalator 1.2 r2
 
-Chciałem zagrać w Return to Dark Tower po polsku. Kiedy z Wieży wyłania się przeciwnik, wolę przeczytać jego słowa na głos i zobaczyć reakcję graczy niż przerywać
-opowieść, żeby ją przetłumaczyć. 
+Chciałem zagrać w Return to Dark Tower po polsku. Kiedy z Wieży wyłania się przeciwnik, wolę przeczytać jego słowa na głos i zobaczyć reakcję pozostałych graczy niż przerywać opowieść, żeby ją przetłumaczyć.
 
-Tak powstało fanowskie spolszczenie. Przygotowałem je dla siebie i dla osób, którym trudniej grać po angielsku. Chciałem, żeby każdy przy stole mógł sam odczytać wskazówkę, wyłapać żart i dać się wciągnąć w historię Czterech Królestw..
+Tak powstało to fanowskie spolszczenie. Przygotowałem je dla siebie i dla osób, którym trudniej grać po angielsku. Chciałem, żeby każdy przy stole mógł samodzielnie odczytać wskazówkę, wyłapać żart i dać się wciągnąć w historię Czterech Królestw.
 
-Aby wiernie oddać świat gry, korzystałem również z podręcznika Return to Dark Tower Fantasy Roleplaying.
+Aby jak najlepiej oddać klimat świata gry, przy opracowywaniu nazw własnych i tekstów fabularnych korzystałem również z oficjalnie licencjonowanego podręcznika RPG *Return to Dark Tower Fantasy Roleplaying*.
 
 [▶ Zobacz pokaz tłumaczenia na YouTube](https://youtu.be/Plag5wq1PYA) · [Zrzuty ekranu](#zrzuty-ekranu) · [Najczęstsze pytania](#najczęstsze-pytania)
 
-> **Stan prac** · Tłumaczenie jest gotowe. Instalator jest jeszcze w trakcie testów. Przed pobraniem zapoznaj się z [wymaganiami](#czego-potrzebujesz) i [ostrzeżeniem dotyczącym instalacji](#materiały-do-pobrania).
+> **Stan prac** · Spolszczenie aplikacji w wersji 1.3.9 (284) zostało ukończone. Przed pobraniem zapoznaj się z [wymaganiami](#czego-potrzebujesz) oraz [informacjami dotyczącymi instalacji](#materiały-do-pobrania).
 
 ## Co zmieniłem w aplikacji?
 
-- Przetłumaczyłem 3647 wpisów w głównej tabeli językowej. Obejmują m.in. przygotowanie partii, wydarzenia, zadania, walkę i eksplorację lochów.
-- Dostosowałem polskie napisy do przycisków i okien. Przygotowałem też polskie logo i wybrane grafiki.
-- Uporządkowałem statystyki i poprawiłem sposób wyświetlania czasu tury.
-- W polskiej wersji poprawiłem działanie dwóch zadań. W jednym z nich po wczytaniu gry ten sam efekt mógł wystąpić kilka razy. Obie zmiany według mnie są z powodu błędu w kodzie aplikacji. Nie potwierdzałem tego z wydawcą, ale do takich wniosków doszedłem po testach fizycznych w tych miejscach w aplikacji.
-- ... więcej informacji, aby nie zanudzać:) możesz przeczytać w pliku **"Kulisy powstawania polskiej wersji aplikacji"**.
+- Przetłumaczyłem wszystkie 3647 wpisów w głównej tabeli językowej aplikacji. Obejmują one m.in. przygotowanie rozgrywki, wydarzenia, zadania, walkę i eksplorację lochów.
+- Ujednoliciłem nazewnictwo postaci, przedmiotów, miejsc i pozostałych elementów gry.
+- Dostosowałem polskie napisy do dostępnego miejsca w przyciskach i oknach aplikacji.
+- Przygotowałem polską wersję logo oraz wybranych elementów graficznych.
+- Uporządkowałem statystyki i poprawiłem sposób obliczania oraz wyświetlania średniego czasu tury.
+- Wprowadziłem dwie poprawki dotyczące działania zadań. W jednym z nich po wczytaniu rozgrywki ten sam efekt mógł wystąpić kilka razy. W drugim gra wyświetlała polecenie ataku dla innego stanu wrogów niż wskazany w opisie zadania. Obie rozbieżności potwierdziłem podczas analizy kodu i prób na telefonie. Przyjętych rozwiązań nie konsultowałem z wydawcą.
+
+Jeśli ciekawi Cię, jak powstawało spolszczenie, jakie napotkałem problemy i jak je rozwiązałem, więcej szczegółów znajdziesz w dołączonym dokumencie **„Kulisy powstawania polskiej wersji aplikacji”**.
 
 ## Pokaz tłumaczenia
 
@@ -29,11 +31,13 @@ Aby wiernie oddać świat gry, korzystałem również z podręcznika Return to D
 
 [Obejrzyj film na YouTube](https://youtu.be/Plag5wq1PYA)
 
-Na filmie przechodzę przez różne ekrany, żeby pokazać polskie teksty. Pomijam część kroków normalnej rozgrywki. Nagranie może zdradzać szczegóły zadań.
+Na filmie pokazuję, jak polskie tłumaczenie prezentuje się na poszczególnych ekranach aplikacji. Nagranie powstało podczas testowania spolszczenia, dlatego część czynności wykonuję wyłącznie po to, żeby wyświetlić kolejne komunikaty.
+
+**Uwaga!** Film może zdradzać szczegóły niektórych zadań i wydarzeń fabularnych.
 
 ## Zrzuty ekranu
 
-Kliknij zrzut, żeby zobaczyć szczegóły. Ekrany sterowania Wieżą i statystyk pochodzą z wcześniejszych prób.
+Kliknij zrzut, żeby zobaczyć szczegóły.
 
 | Wybór dodatków | Zadanie miesięczne |
 | --- | --- |
@@ -50,23 +54,46 @@ Kliknij zrzut, żeby zobaczyć szczegóły. Ekrany sterowania Wieżą i statysty
 | Pamięć | Co najmniej 1 GiB (ok. 1,1 GB) wolnego miejsca |
 | Rozgrywka | Fizyczna gra i Wieża |
 
-Zainstaluj oryginalną grę i instalator w tym samym profilu telefonu. Instalator sprawdza pliki gry i z ich kopii tworzy na telefonie osobną aplikację **Return to Dark Tower PL**. Oryginał zostaje na telefonie. Obie wersje mają własne zapisy i ustawienia.
+Pobierz oryginalną aplikację Return to Dark Tower z Google Play. Gra i instalator spolszczenia muszą znajdować się w tym samym profilu użytkownika na telefonie.
+
+Instalator sprawdza zgodność plików gry i z ich kopii tworzy osobną aplikację **Return to Dark Tower PL**. Robi to bezpośrednio na telefonie i nie przesyła plików gry na zewnętrzne serwery.
+
+Oryginalna aplikacja pozostaje na telefonie bez zmian. Obie wersje mają niezależne ustawienia i zapisy rozgrywek.
 
 ## Materiały do pobrania
 
-> [!WARNING]
-> Podczas testów na Samsungu i Pixelu Google Play Protect ostrzegał przed instalatorem. Google nie potwierdził przyczyny. **Jeśli system zgłosi zagrożenie lub zablokuje instalację, przerwij ją i pozostaw ochronę włączoną.**
+> ⚠️ **Ważna informacja przed instalacją**
+>
+> Podczas testów na telefonach Samsung Galaxy S24 Ultra oraz Google Pixel 11 Pro XL usługa Google Play Protect wyświetlała ostrzeżenia dotyczące instalatora spolszczenia.
+>
+> **Jeśli system zgłosi zagrożenie lub zablokuje instalację, przerwij ją i pozostaw ochronę włączoną.**
+>
+> Więcej informacji znajdziesz w sekcji [Najczęstsze pytania](#najczęstsze-pytania) oraz w instrukcji instalacji.
 
-**[Otwórz folder ze spolszczeniem na MEGA](https://mega.nz/folder/klhBjbRA#bhRnvvpud_Gjg7CCO-Ce0Q)**
+**[Otwórz folder ze spolszczeniem na MEGA](https://mega.nz/folder/A1YU0RQJ#bhRnvvpud_Gjg7CCO-Ce0Q)**
 
 Zacznij od instrukcji. W folderze znajdziesz cztery pliki.
 
 - **Instrukcja instalacji** (PDF, 2 strony) — wymagania i sześć kroków instalacji.
 - **Instalator spolszczenia** — `RTDT-Instalator-PL-284-1.2-r2.apk`.
-- **Film z próby instalacji** (MP4, 1 min 43 s) — nagranie z telefonu, na którym widać również blokadę. Jeśli zobaczysz takie ostrzeżenie, zatrzymaj się na tym etapie.
+- **Film z instalacji spolszczenia** (MP4, 1 min 43 s) — na nagraniu widać również blokadę instalacji. Jeśli zobaczysz takie ostrzeżenie na swoim telefonie, przerwij instalację.
 - **Kulisy powstawania polskiej wersji aplikacji** (PDF, 8 stron) — jak pracowałem nad przekładem, co poprawiłem i jak to sprawdzałem. Strony 2–6 zdradzają szczegóły fabularne.
 
 ## Najczęstsze pytania
+
+<details>
+<summary>Czy spolszczenie jest bezpłatne?</summary>
+
+Tak. Udostępniam spolszczenie bezpłatnie. Do jego instalacji potrzebujesz oryginalnej aplikacji Return to Dark Tower, a do rozgrywki także fizycznej gry z Wieżą.
+
+</details>
+
+<details>
+<summary>Czy spolszczenie będzie aktualizowane?</summary>
+
+W miarę możliwości będę poprawiał zgłoszone błędy i rozwiązywał problemy ze zgodnością z innymi urządzeniami. Aktualizacja oryginalnej aplikacji przez wydawcę może jednak wymagać ponownego dostosowania spolszczenia, dlatego nie mogę zagwarantować zgodności z każdą przyszłą wersją gry.
+
+</details>
 
 <details>
 <summary>Czy mogę kontynuować w polskiej aplikacji partię rozpoczętą w oryginale?</summary>
@@ -106,9 +133,19 @@ Spolszczenie przygotowałem wyłącznie na Androida.
 <details>
 <summary>Co zrobić w razie ostrzeżenia Google Play Protect?</summary>
 
-W trakcie kilkukrotnych prób testując różne wersje wykonanej aplikacji na telefonie Samsungu S24 Ultra i Pixel 11 Pro XL otrzymywałem za każdym razem z Play Protect ostrzeżenie przed instalacją. Przypuszczam, że może to mieć związek z przygotowywaniem przez aplikację zmodyfikowanych kopii plików gry i przekazaniem ich Androidowi do instalacji oraz z tym że nie jest to oficjalna aplikacja ze sklepu Play tylko autorska.
-Jeśli otrzymasz propozycję skanowania to jest to osobny komunikat. Podczas skanowania gotowej aplikacji "PL" przez Google nie zostało wykryte żadne zagrożenie.
-Ochronę pozostaw zawsze włączoną. Film z instalacji pokazuje przebieg mojej instalacji z ostatniej na ten moment wersji aplikacji. Nie wykluczam że wydam jej nowszą wersję jeśli będzie to wymagało jakiś poprawek dla innych modeli telefonów z androidem. [Więcej o Google Play Protect](https://support.google.com/googleplay/answer/2812853?hl=pl).
+**Jeśli system zgłosi zagrożenie lub zablokuje instalację, przerwij ją i pozostaw ochronę włączoną.**
+
+Sama propozycja przeskanowania aplikacji nie oznacza wykrycia zagrożenia. Jeśli chcesz, możesz skorzystać z tej opcji.
+
+Podczas testów różnych wersji **RTDT • Instalator PL** na Samsungu i Pixelu widziałem ostrzeżenia Google Play Protect. Przypuszczam, że mogą mieć związek ze sposobem działania instalatora. Przygotowuje on zmodyfikowane kopie plików oryginalnej gry i przekazuje je systemowi Android do instalacji jako osobną aplikację. Google nie potwierdził przyczyny ostrzeżeń.
+
+Wielokrotnie sprawdzałem działanie instalatora na telefonie i przeprowadzałem kontrole techniczne. Instalator działa lokalnie i nie wymaga dostępu do internetu.
+
+Po przeskanowaniu gotowej aplikacji **Return to Dark Tower PL** zobaczyłem w Google Play Protect komunikat „Ta aplikacja wygląda bezpiecznie”. Ten wynik dotyczył wyłącznie gry.
+
+Dołączony film pokazuje przebieg instalacji spolszczenia na moim telefonie przy użyciu instalatora w wersji 1.2 r2.
+
+[Więcej informacji o Google Play Protect](https://support.google.com/googleplay/answer/2812853?hl=pl)
 
 </details>
 
@@ -122,7 +159,7 @@ Dzięki za każdą uwagę. Udanych wypraw do Mrocznej Wieży!
 
 ---
 
-**lukasz726** · Nieoficjalny projekt fanowski, niezależny od Restoration Games. Prawa do oryginalnej gry i jej materiałów należą do ich właścicieli.
+**lukasz726** · Nieoficjalny projekt fanowski. Spolszczenie powstało niezależnie od wydawcy gry [Return to Dark Tower](https://restorationgames.com/return-to-dark-tower/) – Restoration Games.
 
 <p align="center">
   <a href="https://buycoffee.to/lukasz726" title="Postaw mi kawę w BuyCoffee.to">
